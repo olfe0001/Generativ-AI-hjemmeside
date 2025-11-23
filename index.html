@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+    <meta charset="UTF-8">
+    <title>Kampreferat Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div class="box">
+    <h1>Kampreferat</h1>
+
+    <label>API Key</label>
+    <input id="apiKey" type="password">
+
+    <label>Mit Hold</label>
+    <input id="myTeam" type="text">
+
+    <label>Modstander</label>
+    <input id="opponent" type="text">
+
+    <label>Hjemme/Ude</label>
+    <div class="radios">
+        <label><input type="radio" name="side" value="hjemme" checked> Hjemme</label>
+        <label><input type="radio" name="side" value="ude"> Ude</label>
+    </div>
+
+    <label>Slutresultat</label>
+    <input id="score" type="text">
+
+    <label>Hændelser (punktform)</label>
+    <textarea id="events"></textarea>
+
+    <label>Hold-info</label>
+    <textarea id="teamInfo"></textarea>
+
+    <label>Næste kamp</label>
+    <textarea id="nextMatch"></textarea>
+
+    <button id="generate">Generer tekst</button>
+    <p id="loading" class="hidden">Arbejder...</p>
+
+    <textarea id="output" readonly placeholder="Resultat..."></textarea>
+    <button id="copy" class="hidden">Kopiér</button>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
